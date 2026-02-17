@@ -1,0 +1,119 @@
+Create a complete browser-based educational game using HTML, CSS, and JavaScript.
+
+Game Title:
+“Cian’s Dice and Number V2 – Online Game App”
+
+Purpose:
+A game-based interactive mathematics learning app aligned with DepEd MELCs, designed for Grades 1–6 learners. The game must be engaging, kid-friendly, and classroom-ready.
+
+MAIN FEATURES:
+
+1. HOME SCREEN
+- Display the game title: “Cian’s Dice and Number V2 – Online Game App”
+- Show buttons for the following math modes:
+  • Whole Numbers
+  • Fractions
+  • Decimals
+  • Money
+  • Integers
+
+2. LEVEL SELECTION
+- After selecting a mode, display three difficulty buttons:
+  • Easy
+  • Average
+  • Difficult
+
+3. LEVEL RULES
+- Easy: simple numbers, single operation, longer time
+- Average: larger numbers, mixed operations, medium time
+- Difficult: multi-step or MDAS questions, shortest time
+
+Time per level:
+- Easy: 60 seconds
+- Average: 45 seconds
+- Difficult: 30 seconds
+
+4. QUESTION GENERATION USING THREE DICE
+- The game must simulate **3 dice** per question:
+  • Dice 1: generates the first number
+  • Dice 2: generates the operation ( + , − , × , ÷ )
+  • Dice 3: generates the second number
+- Each dice must **display the number or operation inside the dice visually** so learners can see them
+- The app should combine the three dice to form the question, e.g., “5 × 3” or “7 + 12”
+- Timer starts as soon as the dice are rolled
+- Answer input box must appear for learners to solve
+
+5. LEVEL-BASED QUESTION DIFFICULTY
+
+WHOLE NUMBERS:
+- Easy: addition and subtraction (1–20)
+- Average: addition, subtraction, multiplication (1–100)
+- Difficult: addition, subtraction, multiplication, division, MDAS (2–3 digit)
+
+FRACTIONS:
+- Easy: identify and compare fractions, same denominator
+- Average: add and subtract fractions with same denominator
+- Difficult: mixed fractions and multi-step operations
+
+DECIMALS:
+- Easy: addition of tenths
+- Average: add and subtract hundredths
+- Difficult: multiply and divide decimals
+
+MONEY (Philippine Peso):
+- Easy: count coins and bills up to ₱100
+- Average: add and subtract money
+- Difficult: multi-step money problems
+
+INTEGERS:
+- Easy: identify and compare positive and negative integers
+- Average: add and subtract integers
+- Difficult: MDAS with integers
+
+6. GAMEPLAY
+- Roll three dice each turn (1 number, 1 operation, 1 number)
+- Generate question visually using dice values
+- Show timer countdown
+- Check answer automatically when submitted
+- Display current score
+- Include “steal” mechanic if wrong (optional for multiplayer)
+
+7. AUDIO FEEDBACK
+- Include audio feedback using preloaded sound files:
+  • Play “Correct! Very good!” when answer is correct
+  • Play “Please try again” when answer is wrong
+  • Play “Time’s up” when timer ends
+  • Play a victory/congratulations sound when game is completed
+
+8. BACKGROUND MUSIC
+- Light, playful, copyright-free music
+- Loop enabled, low volume
+- Include music ON/OFF toggle button
+
+9. SCORING SYSTEM
+- +1 point for every correct answer
+- Display current score
+- Target score per game (e.g., 10 questions)
+
+10. RESULT SCREEN
+After completing the game:
+- Display “Congratulations!”
+- Show selected mode and level
+- Show final score
+- Play a victory sound
+- Include “Play Again” button
+
+11. DESIGN REQUIREMENTS
+- Bright, kid-friendly colors
+- Large readable fonts
+- Dice must visually show numbers and operation
+- Responsive design (works on laptops, tablets, projectors)
+
+12. TECHNICAL REQUIREMENTS
+- Use only HTML, CSS, and JavaScript
+- All code must be in one Replit project
+- Include clear comments in the code
+- No external paid libraries
+
+Output:
+Provide complete working files (index.html, style.css, script.js) that can run immediately in Replit, including 3-dice gameplay, timer, audio feedback, background music, levels, modes, and result screen.

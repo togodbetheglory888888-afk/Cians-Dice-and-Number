@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Architects+Daughter&family=DM+Sans:wght@400;500;700&family=Fira+Code:wght@500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Bright, playful palette */
+  --background: 210 40% 98%;
+  --foreground: 222 47% 11%;
+  
+  --primary: 215 100% 50%;      /* Bright Blue */
+  --primary-foreground: 0 0% 100%;
+  
+  --secondary: 45 100% 50%;     /* Sunny Yellow */
+  --secondary-foreground: 222 47% 11%;
+  
+  --destructive: 0 84% 60%;     /* Red */
+  --destructive-foreground: 210 40% 98%;
+  
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+  
+  --accent: 142 71% 45%;        /* Green for success */
+  --accent-foreground: 210 40% 98%;
+  
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  
+  --border: 214 32% 91%;
+  --input: 214 32% 91%;
+  --ring: 221 83% 53%;
+  
+  --radius: 1rem;
+  
+  /* Custom Fonts */
+  --font-display: 'Architects Daughter', cursive;
+  --font-body: 'DM Sans', sans-serif;
+  --font-mono: 'Fira Code', monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased font-body overflow-x-hidden bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-100 via-transparent to-transparent;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply font-bold tracking-tight text-foreground;
+  }
+}
+
+@layer components {
+  /* 3D Button Effect */
+  .btn-pushable {
+    @apply relative border-0 bg-transparent p-0 cursor-pointer outline-offset-4 transition-all duration-150;
+  }
+  .btn-shadow {
+    @apply absolute top-0 left-0 h-full w-full rounded-2xl bg-black/20 transform translate-y-1.5 transition-transform duration-500 ease-out;
+  }
+  .btn-edge {
+    @apply absolute top-0 left-0 h-full w-full rounded-2xl bg-gradient-to-r from-black/20 to-black/40;
+  }
+  .btn-front {
+    @apply block relative -translate-y-1.5 rounded-2xl bg-primary px-8 py-4 text-white font-bold text-xl transform transition-transform duration-500 ease-out;
+  }
+  .btn-pushable:hover .btn-front {
+    @apply -translate-y-2;
+  }
+  .btn-pushable:hover .btn-shadow {
+    @apply translate-y-2;
+  }
+  .btn-pushable:active .btn-front {
+    @apply translate-y-0.5;
+  }
+  .btn-pushable:active .btn-shadow {
+    @apply translate-y-1;
+  }
+  
+  /* Dice Styles */
+  .dice-face {
+    @apply w-24 h-24 bg-white rounded-xl shadow-lg border-4 border-slate-200 flex items-center justify-center text-4xl font-mono font-bold text-slate-700 transform transition-all duration-300;
+  }
+  .dice-face.rolling {
+    animation: shake 0.5s cubic-bezier(.36,.07,.19,.97) both;
+  }
+}
+
+@keyframes shake {
+  10%, 90% { transform: translate3d(-1px, 0, 0) rotate(-5deg); }
+  20%, 80% { transform: translate3d(2px, 0, 0) rotate(5deg); }
+  30%, 50%, 70% { transform: translate3d(-4px, 0, 0) rotate(-10deg); }
+  40%, 60% { transform: translate3d(4px, 0, 0) rotate(10deg); }
+}
